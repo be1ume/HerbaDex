@@ -1,0 +1,42 @@
+index,label,number,scientific_name,local_name,english_name,toxic
+0,01_Hibiscus_rosa-sinensis,1,Hibiscus rosa-sinensis,Gumamela,Hibiscus,False
+1,02_Psidium_guajava,2,Psidium guajava,Bayabas,Guava,False
+2,03_Antidesma_bunius,3,Antidesma bunius,Bignay,Salamander tree,False
+3,04_Vitex_negundo,4,Vitex negundo,Lagundi,Five-leaved chaste tree,False
+4,05_Moringa_oleifera,5,Moringa oleifera,Malunggay,Moringa,False
+5,06_Blumea_balsamifera,6,Blumea balsamifera,Sambong,Ngai camphor,False
+6,07_Origanum_vulgare,7,Origanum vulgare,Oregano,Wild marjoram,False
+7,08_Peperomia_pellucida,8,Peperomia pellucida,Ulasimang bato,Silver bush,False
+8,09_Centella_asiatica,9,Centella asiatica,Takip-kuhol,Indian pennywort,False
+9,10_Coleus_scutellarioides,10,Coleus scutellarioides,Mayana,Painted nettle,False
+10,11_Phyllanthus_niruri,11,Phyllanthus niruri,Sampa-sampalukan,Stone-breaker,False
+11,12_Corchorus_olitorius,12,Corchorus olitorius,Saluyot,Jute,False
+12,13_Momordica_charantia,13,Momordica charantia,Ampalaya,Bitter gourd,False
+13,14_Euphorbia_hirta,14,Euphorbia hirta,Tawa-tawa,Asthma plant,False
+14,15_Curcuma_longa,15,Curcuma longa,Luyang dilaw,Turmeric,False
+15,16_Carmona_retusa,16,Carmona retusa,Tsaang gubat,Philippine tea,False
+16,17_Senna_alata,17,Senna alata,Akapulko,Ringworm bush,False
+17,18_Mentha_cordifolia,18,Mentha cordifolia,Yerba buena,Spearmint,False
+18,19_Capsicum_frutescens,19,Capsicum frutescens,Siling labuyo,Chili pepper,False
+19,20_Jatropha_curcas,20,Jatropha curcas,Tuba-tuba,Physic nut,True
+20,21_Ocimum_basilicum,21,Ocimum basilicum,Balanoy,Sweet basil,False
+21,22_Nerium_oleander,22,Nerium oleander,Adelfa,Oleander,True
+22,23_Pandanus_amaryllifolius,23,Pandanus amaryllifolius,Pandan,Pandan,False
+23,24_Aloe_barbadensis,24,Aloe barbadensis,Sabila,Aloe vera,False
+24,25_Lagerstroemia_speciosa,25,Lagerstroemia speciosa,Banaba,Crape myrtle,False
+25,26_Averrhoa_bilimbi,26,Averrhoa bilimbi,Kamias,Bilimbi,False
+26,27_Annona_muricata,27,Annona muricata,Guyabano,Soursop,False
+27,28_Citrus_aurantiifolia,28,Citrus aurantiifolia,Dayap,Key lime,False
+28,29_Premna_odorata,29,Premna odorata,Alagaw,Fragrant premna,False
+29,30_Gliricidia_sepium,30,Gliricidia sepium,Kakawate,Madre de cacao,False
+30,31_Citrus_sinensis,31,Citrus sinensis,Dalandan,Sweet orange,False
+31,32_Mangifera_indica,32,Mangifera indica,Mangga,Mango,False
+32,33_Citrus_microcarpa,33,Citrus microcarpa,Kalamansi,Philippine lime,False
+33,34_Impatiens_balsamina,34,Impatiens balsamina,Kamantigue,Garden balsam,False
+34,35_Arachis_hypogaea,35,Arachis hypogaea,Mani,Peanut,False
+35,36_Tamarindus_indica,36,Tamarindus indica,Sampalok,Tamarind,False
+36,37_Leucaena_leucocephala,37,Leucaena leucocephala,Ipil-ipil,River tamarind,False
+37,38_Ipomoea_batatas,38,Ipomoea batatas,Kamote,Sweet potato,False
+38,39_Manihot_esculenta,39,Manihot esculenta,Kamoteng kahoy,Cassava,False
+39,40_Citrus_maxima,40,Citrus maxima,Suha,Pomelo,False
+40,41_unknown,41,,Not recognized,,False

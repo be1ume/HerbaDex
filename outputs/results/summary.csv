@@ -1,0 +1,14 @@
+,value
+Images (train / val / test),3591 / 771 / 767
+Classes,41 (40 plants + unknown)
+Training time (final model),4.0 min
+Test accuracy,99.61%
+Macro precision / recall / F1,0.996 / 0.996 / 0.996
+'Not recognized' cutoff,0.88
+Known plants correctly identified with the cutoff (test),97.31%
+Test A: never-seen species rejected,82.22%
+Test B: removed species rejected,"10. Mayana 3%, 33. Kalamansi 57%, 37. Ipil-ipil 52%"
+Real-world photos (section 11),"15 tested, 3 'Not recognized'"
+TFLite model size,6.1 MB
+Speed (laptop CPU),7.6 ms per image
+"Baseline (original study, VGG19)",92.67% (different split - compare with care)

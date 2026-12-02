@@ -1,0 +1,26 @@
+# Raw and preprocessed data (download from Mendeley/Kaggle, see HerbaDex_dataset_README.txt)
+Philippine Medicinal Plant Leaf Dataset/
+data/
+unknown_images/
+my_photos/
+HerbaDex_dataset_submission.zip
+
+# Large media
+video for demo/
+
+# Full Keras models (the app only needs outputs/app/leaf_classifier.tflite)
+outputs/models/
+
+# Python / Jupyter
+_tv/
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+
+# Office temp files
+~$*
+
+# OS
+Thumbs.db
+desktop.ini
+.DS_Store

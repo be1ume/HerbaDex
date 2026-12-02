@@ -1,0 +1,24 @@
+{
+  "model": "MobileNetV3-Large, fine-tuned (transfer learning from ImageNet)",
+  "input": {
+    "width": 224,
+    "height": 224,
+    "channels": 3,
+    "dtype": "float32",
+    "pixel_range": "0-255 (no normalization)",
+    "crop": "centre square"
+  },
+  "num_classes": 41,
+  "unknown_index": 40,
+  "threshold": 0.88,
+  "dataset": "PhilMedic: Philippine Medicinal Plant Leaf Dataset (E. Custodio, Mendeley Data, CC BY 4.0)",
+  "images": {
+    "train": 3591,
+    "val": 771,
+    "test": 767
+  },
+  "test_accuracy": 0.9961,
+  "macro_f1": 0.9959,
+  "test_a_unknown_rejected": 0.8222,
+  "model_size_mb": 6.1
+}
