@@ -26,5 +26,3 @@ cd herbadex
 flutter pub get
 flutter run
 ```
-
-> For education only. Not medical advice.
