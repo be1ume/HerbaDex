@@ -24,3 +24,8 @@ __pycache__/
 Thumbs.db
 desktop.ini
 .DS_Store
+
+# Docs kept local only
+HerbaDex_dataset_README.txt
+Philippine_Medicinal_Plant_Classification_IEEE.docx
+demo_script.md
